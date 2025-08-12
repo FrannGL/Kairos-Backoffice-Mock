@@ -22,7 +22,11 @@ const Navbar = () => {
             alt="Logo"
             sx={{ width: 110, height: "auto", objectFit: "contain" }}
           />
-          <Typography color="textPrimary" variant="h6" noWrap sx={{ pt: 0.5 }}>
+          <Typography
+            variant="h6"
+            noWrap
+            sx={{ pt: 0.5, color: "primary.dark" }}
+          >
             Taller de Ofertas Comerciales
           </Typography>
         </Stack>

@@ -1,6 +1,6 @@
 import { ChevronRight, GridViewOutlined } from "@mui/icons-material";
 
-import { IconButton, Stack, Typography, useTheme } from "@mui/material";
+import { IconButton, Stack, Typography } from "@mui/material";
 
 type UserInfoProps = {
   nombre: string;
@@ -10,8 +10,6 @@ type UserInfoProps = {
 };
 
 const UserInfo = ({ nombre, code, onInicio, onSalir }: UserInfoProps) => {
-  const theme = useTheme();
-
   const iconButtonStyle = {
     width: 40,
     height: 40,
@@ -21,7 +19,7 @@ const UserInfo = ({ nombre, code, onInicio, onSalir }: UserInfoProps) => {
     alignItems: "center",
     display: "flex",
     backgroundColor: "#f5f5f5",
-    color: theme.palette.primary.main,
+    color: "primary.main",
     padding: 3.5,
     "&:hover": {
       backgroundColor: "#e0e0e0",
@@ -41,7 +39,7 @@ const UserInfo = ({ nombre, code, onInicio, onSalir }: UserInfoProps) => {
           </IconButton>
           <Typography
             variant="caption"
-            sx={{ color: theme.palette.primary.main, fontWeight: 500 }}
+            sx={{ color: "primary.main", fontWeight: 500 }}
           >
             Inicio
           </Typography>
@@ -53,7 +51,7 @@ const UserInfo = ({ nombre, code, onInicio, onSalir }: UserInfoProps) => {
           </IconButton>
           <Typography
             variant="caption"
-            sx={{ color: theme.palette.primary.main, fontWeight: 500 }}
+            sx={{ color: "primary.main", fontWeight: 500 }}
           >
             Salir
           </Typography>

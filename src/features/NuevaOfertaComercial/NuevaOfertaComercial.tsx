@@ -1,43 +1,26 @@
-import { useEffect, useState } from "react";
-import { Box, Typography, CircularProgress } from "@mui/material";
+import { Box, Grid } from "@mui/material";
 
 const CrearOfertaComercial = () => {
-  const [data, setData] = useState(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    fetch("/api/ofertacomercial/buscar")
-      .then((res) => res.json())
-      .then((json) => {
-        setData(json);
-        setTimeout(() => {
-          setLoading(false);
-        }, 2000);
-      })
-      .catch(() => {
-        setTimeout(() => {
-          setLoading(false);
-        }, 2000);
-      });
-  }, []);
-
-  if (loading)
-    return (
-      <Box
-        display="flex"
-        justifyContent="center"
-        alignItems="center"
-        height="100%"
-      >
-        <CircularProgress />
-      </Box>
-    );
-
   return (
-    <Box p={2}>
-      <Typography variant="h6">Crear Oferta Comercial</Typography>
-      <pre>{JSON.stringify(data, null, 2)}</pre>
-    </Box>
+    <Grid container sx={{ pt: 6 }}>
+      <Grid size={8}>
+        <Box
+          sx={{
+            width: "80%",
+            backgroundColor: "grey.100",
+            color: "primary.dark",
+            p: 2,
+            borderRadius: 1,
+            fontFamily: "'Merriweather', serif",
+            fontSize: "1.5rem",
+            fontWeight: 700,
+          }}
+        >
+          Titulo
+        </Box>
+      </Grid>
+      <Grid size={4}>asd</Grid>
+    </Grid>
   );
 };
 

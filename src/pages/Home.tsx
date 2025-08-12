@@ -1,13 +1,11 @@
 import { useState } from "react";
 
-import { Tabs, Tab, useTheme, Box } from "@mui/material";
+import { Box, Divider, Tab, Tabs } from "@mui/material";
 import CrearOfertaComercial from "../features/NuevaOfertaComercial/NuevaOfertaComercial";
 import RepositorioOfertasCreadas from "../features/RepositorioDeOfertas/RepositorioDeOfertas";
 
 const Home = () => {
   const [tabIndex, setTabIndex] = useState(0);
-
-  const theme = useTheme();
 
   const handleChange = (_: React.SyntheticEvent, newValue: number) => {
     setTabIndex(newValue);
@@ -21,7 +19,7 @@ const Home = () => {
         aria-label="home tabs"
         sx={{
           "& .MuiTabs-indicator": {
-            backgroundColor: theme.palette.primary.main,
+            backgroundColor: "primary.dark",
           },
         }}
       >
@@ -29,8 +27,10 @@ const Home = () => {
           label="Crear Oferta Comercial"
           sx={{
             color: "rgba(0, 0, 0, 0.6)",
+            textTransform: "capitalize",
+            fontSize: "1rem",
             "&.Mui-selected": {
-              color: theme.palette.primary.main,
+              color: "primary.dark",
             },
           }}
         />
@@ -38,12 +38,16 @@ const Home = () => {
           label="Repositorio de Ofertas Creadas"
           sx={{
             color: "rgba(0, 0, 0, 0.6)",
+            textTransform: "capitalize",
+            fontSize: "1rem",
             "&.Mui-selected": {
-              color: theme.palette.primary.main,
+              color: "primary.dark",
             },
           }}
         />
       </Tabs>
+
+      <Divider />
 
       {tabIndex === 0 && <CrearOfertaComercial />}
       {tabIndex === 1 && <RepositorioOfertasCreadas />}
