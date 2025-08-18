@@ -1,0 +1,114 @@
+.input {
+  position: relative;
+  width: 100%;
+  font-family: "Benton Sans", sans-serif;
+  margin-bottom: 16px;
+
+  .inputName {
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 4px;
+    color: #070e46;
+  }
+
+  .inputContainer {
+    position: relative;
+    border: 1.5px solid #070e46;
+    border-radius: 8px;
+    transition: border-color 0.3s, background-color 0.3s;
+
+    &.error {
+      border-color: #d32f2f;
+    }
+
+    .clearIcon {
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 25px;
+      color: #001391;
+      cursor: pointer;
+      z-index: 2;
+      user-select: none;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: #000;
+      }
+    }
+
+    .label {
+      position: absolute;
+      top: 5px;
+      left: 8px;
+      font-size: 10px;
+      color: rgba(7, 14, 70, 0.5);
+      background: transparent;
+      padding: 0 4px;
+      transform: translateY(0);
+      transform-origin: left center;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      z-index: 1;
+      pointer-events: none;
+
+      &.errorLabel {
+        color: #e53935;
+      }
+    }
+
+    .inputField {
+      width: 100%;
+      padding: 14px;
+      padding-right: 40px;
+      padding-top: 20px;
+      border: none;
+      background: transparent;
+      font-size: 0.85rem;
+      font-weight: 500;
+      outline: none;
+      box-sizing: border-box;
+      color: #070e46;
+      position: relative;
+      z-index: 2;
+
+      &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+      }
+
+      &::placeholder {
+        opacity: 0;
+      }
+
+      &:focus::placeholder {
+        opacity: 0;
+      }
+
+      @media (max-width: 1000px) {
+        max-width: 150px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+  }
+
+  .errorMessage {
+    color: #d32f2f;
+    font-size: 0.65rem;
+    margin-top: 4px;
+    padding-left: 12px;
+  }
+
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: none;
+  }
+}

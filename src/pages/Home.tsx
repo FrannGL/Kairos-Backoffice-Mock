@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 import { Box, Divider, Tab, Tabs } from "@mui/material";
-import CrearOfertaComercial from "../features/NuevaOfertaComercial/NuevaOfertaComercial";
+import CrearOfertaComercial from "../features/NuevaOfertaComercial/components/NuevaOfertaComercial";
 import RepositorioOfertasCreadas from "../features/RepositorioDeOfertas/RepositorioDeOfertas";
 
 const Home = () => {

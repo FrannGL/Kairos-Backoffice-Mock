@@ -23,9 +23,12 @@ const Navbar = () => {
             sx={{ width: 110, height: "auto", objectFit: "contain" }}
           />
           <Typography
-            variant="h6"
+            variant="h1"
             noWrap
-            sx={{ pt: 0.5, color: "primary.dark" }}
+            color="primary.dark"
+            fontWeight={500}
+            fontSize="1.3rem"
+            sx={{ pt: 0.5 }}
           >
             Taller de Ofertas Comerciales
           </Typography>
